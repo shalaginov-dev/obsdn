@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "47bbbad1e2804655",
+    "type": "split",
+    "children": [
+      {
+        "id": "39101785518bfb0a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fbe00bd20bdb7ccc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1C_Mentorship_PRO_AI_Lab/00_Навигация/00 — Карта AI Lab.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "00 — Карта AI Lab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "de35654e931c858d",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a6844c7fb21f8e2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eea0d820ab67ae22",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "ca3f0f530e5b0079",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "d79dd1d4ff844706",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "52963058db814169",
+    "type": "split",
+    "children": [
+      {
+        "id": "61d0cd7924b479cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8a6e45055d1fa65b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1C_Mentorship_PRO_AI_Lab/05_Справочник/AI для 1С — набор практических сценариев.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "c143b1abbceb5ef6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1C_Mentorship_PRO_AI_Lab/05_Справочник/AI для 1С — набор практических сценариев.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "8fc5afb2c458aa99",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "ac93db546d0ec3c3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "2bc4bff2ba3a5e1d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "1C_Mentorship_PRO_AI_Lab/05_Справочник/AI для 1С — набор практических сценариев.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "fbe00bd20bdb7ccc",
+  "lastOpenFiles": [
+    "1C_Mentorship_PRO_AI_Lab/06_Источники/Каталог официальных источников.md",
+    "1C_Mentorship_PRO_AI_Lab/05_Справочник/Skills, Rules, Hooks, MCP — в чём разница.md",
+    "1C_Mentorship_PRO_AI_Lab/05_Справочник/AI-автоматизация — какие бывают типы решений.md",
+    "1C_Mentorship_PRO_AI_Lab/05_Справочник/AI для 1С — набор практических сценариев.md",
+    "1C_Mentorship_PRO_AI_Lab/04_Шаблоны/AGENTS.md — правила AI для проекта 1С.md",
+    "1C_Mentorship_PRO_AI_Lab/04_Шаблоны/Шаблон задания для coding agent.md",
+    "1C_Mentorship_PRO_AI_Lab/04_Шаблоны/Чек-лист безопасного запуска агента.md",
+    "1C_Mentorship_PRO_AI_Lab/02_Инструменты/OpenCode — открытый coding agent.md",
+    "1C_Mentorship_PRO_AI_Lab/02_Инструменты/n8n — визуальная автоматизация и AI-workflow.md",
+    "1C_Mentorship_PRO_AI_Lab/02_Инструменты/Codex — агент для работы с проектом и терминалом.md",
+    "1C_Mentorship_PRO_AI_Lab/02_Инструменты/Claude Code — coding agent в терминале и IDE.md",
+    "1C_Mentorship_PRO_AI_Lab/02_Инструменты/Сравнение n8n, Make, Zapier и собственного кода.md",
+    "1C_Mentorship_PRO_AI_Lab/02_Инструменты/Сравнение Cursor, Codex, Claude Code и OpenCode.md",
+    "1C_Mentorship_PRO_AI_Lab/02_Инструменты/Инструменты 1С для AI-разработки.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 01 — Карта AI-экосистемы.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 02 — Модели и выбор инструмента.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 05 — Harness Engineering.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 08 — Multi-Agent Systems.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 06 — MCP и подключение инструментов.md",
+    "1C_Mentorship_PRO_AI_Lab/04_Шаблоны/Skill — Code Review для BSL.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 12 — Итоговый проект AI Engineering Lab.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 11 — Надёжность, безопасность и контроль качества.md",
+    "1C_Mentorship_PRO_AI_Lab/01_Модули/Модуль 10 — ИИ в разработке 1С.md",
+    "1C_Mentorship_PRO_AI_Lab/00_Навигация/00 — Карта AI Lab.md",
+    "1C_Mentorship_PRO_AI_Lab/04_Шаблоны/Cursor Rule — BSL и стандарты 1С.md",
+    "1C_Mentorship_PRO_AI_Lab/03_Практические_лаборатории/Лаборатория 01 — Первый coding agent на учебном проекте 1С.md"
+  ]
+}

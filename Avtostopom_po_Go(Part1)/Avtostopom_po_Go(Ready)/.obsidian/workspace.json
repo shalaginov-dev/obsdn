@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "3ce014d6ce178213",
+    "type": "split",
+    "children": [
+      {
+        "id": "95d1dfd46826ffd8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c056cb4bbd7ef4d2",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a9862a9ef3e60c10",
+    "type": "split",
+    "children": [
+      {
+        "id": "501e385caec4c694",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "054c393952171c99",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "643ec50f7c8e1e1f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "ad6a7c4e7c46f566",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 221.5
+  },
+  "right": {
+    "id": "8b481325ec2ce140",
+    "type": "split",
+    "children": [
+      {
+        "id": "94f21436f0d12aae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9b908fb92b0b3e27",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Планировщик Go.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Планировщик Go"
+            }
+          },
+          {
+            "id": "0c425f1b7a535c35",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Планировщик Go.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Планировщик Go"
+            }
+          },
+          {
+            "id": "2616ee7e08a7cbd4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "3c10777b021f3594",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Планировщик Go.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Планировщик Go"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false
+    }
+  },
+  "active": "c056cb4bbd7ef4d2",
+  "lastOpenFiles": [
+    "Без названия.base",
+    "Интерфейсы.md",
+    "Slice.md",
+    "Стек и куча.md",
+    "Преобразование типов данных.md",
+    "Брошюра.md",
+    "Cache/ff0dd2dbd0b2372755dae29462096bb9.png",
+    "Cache/81814630fe25bb15729c5aeb11a1505f.png",
+    "Многопоточка/Каналы (chan).md",
+    "Многопоточка/Пакет sync.md",
+    "Многопоточка/Горутины.md",
+    "Многопоточка/Конкурентность и Параллелизм.md",
+    "Многопоточка/Аксиомы каналов в Go.md",
+    "string.md",
+    "Структуры и методы.md",
+    "Map.md",
+    "Указатели.md",
+    "Многопоточка/Context.md",
+    "Виды auth,Сессии,JWT-токены.md",
+    "Анонимные функции и замыкание.md",
+    "Cache/Pasted image 20250313180505.png",
+    "Cache/Pasted image 20250313180405.png",
+    "Cache/Pasted image 20250211172135.png",
+    "Cache/Pasted image 20250211172103.png",
+    "Cache/Pasted image 20250211172038.png",
+    "JSON.md",
+    "Хеш-таблица и хеш-функция.md",
+    "Анатомия интернета/gRPC.md",
+    "Анатомия интернета/Кратко про http.md",
+    "Анатомия интернета/TCP_IP.md",
+    "Анатомия интернета/TCP и UDP.md",
+    "Анатомия интернета/REST API.md",
+    "Анатомия интернета/HTTPS.md",
+    "Cache/Pasted image 20250316134609.png",
+    "Cache/Pasted image 20250315021951.png",
+    "Cache/Pasted image 20250315021923.png",
+    "Анатомия интернета",
+    "Многопоточка",
+    "Cache",
+    "3 пункт"
+  ]
+}
